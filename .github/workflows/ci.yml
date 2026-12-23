@@ -12,7 +12,7 @@ jobs:
     steps:
       - run: echo "The name of your repository is ${{ github.repository }}."
       - name: Check out repository code
-        uses: actions/checkout@v2
+        uses: actions/checkout@0717577d45739eb3c851188b29f50ed6c0b2194e # v2.8.0
       - run: echo "The ${{ github.repository }} repository has been cloned to the runner."
       - run: echo "The workflow is now ready to test your code on the runner."
       - name: Create Archive of the mdd directory
@@ -203,7 +203,7 @@ jobs:
     needs: build-lab-xe
     steps:
       - name: Check out repository code
-        uses: actions/checkout@v2
+        uses: actions/checkout@0717577d45739eb3c851188b29f50ed6c0b2194e # v2.8.0
       - run: echo "The workflow is now ready to test your code on the runner."
       - name: update ubuntu
         run: apt-get update
@@ -282,7 +282,7 @@ jobs:
     needs: test-oc-xe
     steps:
       - name: Check out repository code
-        uses: actions/checkout@v2
+        uses: actions/checkout@0717577d45739eb3c851188b29f50ed6c0b2194e # v2.8.0
       - run: echo "The workflow is now ready to test your code on the runner."
       - name: update ubuntu
         run: apt-get update
@@ -324,7 +324,7 @@ jobs:
     needs: remove-mdd-logic-xe
     steps:
       - name: Check out repository code
-        uses: actions/checkout@v2
+        uses: actions/checkout@0717577d45739eb3c851188b29f50ed6c0b2194e # v2.8.0
       - run: echo "The workflow is now ready to test your code on the runner."
       - name: update ubuntu
         run: apt-get update
@@ -407,7 +407,7 @@ jobs:
         shell: bash
       - run: echo "The name of your repository is ${{ github.repository }}."
       - name: Check out repository code
-        uses: actions/checkout@v2
+        uses: actions/checkout@0717577d45739eb3c851188b29f50ed6c0b2194e # v2.8.0
       - run: echo "The ${{ github.repository }} repository has been cloned to the runner."
       - run: echo "The workflow is now ready to test your code on the runner."
       - name: Create Archive of the mdd directory
@@ -542,7 +542,7 @@ jobs:
     needs: build-lab-xr
     steps:
       - name: Check out repository code
-        uses: actions/checkout@v2
+        uses: actions/checkout@0717577d45739eb3c851188b29f50ed6c0b2194e # v2.8.0
       - run: echo "The workflow is now ready to test your code on the runner."
       - name: update ubuntu
         run: apt-get update
@@ -617,7 +617,7 @@ jobs:
     needs: test-oc-xr
     steps:
       - name: Check out repository code
-        uses: actions/checkout@v2
+        uses: actions/checkout@0717577d45739eb3c851188b29f50ed6c0b2194e # v2.8.0
       - run: echo "The workflow is now ready to test your code on the runner."
       - name: update ubuntu
         run: apt-get update
@@ -659,7 +659,7 @@ jobs:
     needs: remove-mdd-logic-xr
     steps:
       - name: Check out repository code
-        uses: actions/checkout@v2
+        uses: actions/checkout@0717577d45739eb3c851188b29f50ed6c0b2194e # v2.8.0
       - run: echo "The workflow is now ready to test your code on the runner."
       - name: update ubuntu
         run: apt-get update
@@ -738,7 +738,7 @@ jobs:
         shell: bash
       - run: echo "The name of your repository is ${{ github.repository }}."
       - name: Check out repository code
-        uses: actions/checkout@v2
+        uses: actions/checkout@0717577d45739eb3c851188b29f50ed6c0b2194e # v2.8.0
       - run: echo "The ${{ github.repository }} repository has been cloned to the runner."
       - run: echo "The workflow is now ready to test your code on the runner."
       - name: Create Archive of the mdd directory
@@ -870,7 +870,7 @@ jobs:
     needs: build-lab-nx
     steps:
       - name: Check out repository code
-        uses: actions/checkout@v2
+        uses: actions/checkout@0717577d45739eb3c851188b29f50ed6c0b2194e # v2.8.0
       - run: echo "The workflow is now ready to test your code on the runner."
       - name: update ubuntu
         run: apt-get update
@@ -945,7 +945,7 @@ jobs:
     needs: test-oc-nx
     steps:
       - name: Check out repository code
-        uses: actions/checkout@v2
+        uses: actions/checkout@0717577d45739eb3c851188b29f50ed6c0b2194e # v2.8.0
       - run: echo "The workflow is now ready to test your code on the runner."
       - name: update ubuntu
         run: apt-get update
